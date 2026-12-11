@@ -62,9 +62,10 @@ the next visit without a new build.
    least 16 characters.
 2. In Croon, open **Settings › Integrations › Webhooks** and add one:
    - URL: `https://your-site.com/api/croon-webhook`
-   - Body: JSON
-   - Secret: the same `CROON_WEBHOOK_SECRET`
-   - Events: published, unpublished, deleted, rewritten, and moved
+   - Payload: JSON
+   - Signing secret: the same `CROON_WEBHOOK_SECRET`
+   - Events: Record published, Record unpublished, Published record
+     deleted, Published record converted, and Published record moved
 3. Publish a change in Croon. The webhook's deliveries in the panel show
    `{"revalidated":["article"]}`, and the site shows the change on its next
    visit.
