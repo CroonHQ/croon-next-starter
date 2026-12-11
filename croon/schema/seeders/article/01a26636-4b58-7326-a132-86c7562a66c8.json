@@ -1,0 +1,30 @@
+{
+    "id": "01a26636-4b58-7326-a132-86c7562a66c8",
+    "modelId": "m_1pu963l76gyx",
+    "status": "published",
+    "locales": null,
+    "position": 3072,
+    "values": {
+        "f_snvg2iz9gpou": "Publish, and the site follows",
+        "f_2uum53yxc92i": "publish-and-the-site-follows",
+        "f_ewqsego7scta": "2026-12-05",
+        "f_xgdvzj9kx2da": "Drafts stay in the panel until you publish them. Then the site picks up the change on its own.",
+        "f_2ld93farnfx0": "01a26636-4685-7358-b438-4d7c80a6cd66",
+        "f_gnefdwdl0vvk": "01a26636-48d8-74d0-9d63-b6a19f42b4f2",
+        "f_81hfcrte3byy": "<p>Every record in Croon has two versions: a draft that editors work on, and the published one the site reads. Saving changes the draft; publishing makes it what visitors see.</p><h2>From the panel to the site</h2><p>A site that is built ahead of time needs to hear about a change. Croon tells it: a deploy rebuilds a static site on every publish, and a webhook refreshes the pages of a site that caches them. The starter&#039;s README says which one this starter uses and how to set it up.</p><h2>Planned for later</h2><p>A record can also be scheduled: Croon publishes it at the time you choose, and the site follows as if you had pressed the button yourself.</p>",
+        "f_ho57mo2za28h": {
+            "description": "How a change goes from Croon's panel to this site: drafts, publishing, and rebuilds."
+        }
+    },
+    "assets": [
+        {
+            "id": "01a26636-4685-7358-b438-4d7c80a6cd66",
+            "file": "assets/01a26636-4685-7358-b438-4d7c80a6cd66/cover-publishing.jpg",
+            "name": "cover-publishing.jpg",
+            "alt": {},
+            "title": {},
+            "focalPoint": null,
+            "folder": []
+        }
+    ]
+}

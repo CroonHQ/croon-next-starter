@@ -1,0 +1,23 @@
+{
+    "id": "01a26636-4974-73ab-98f0-c0822671eabd",
+    "modelId": "m_2407rthpulqj",
+    "status": "published",
+    "locales": null,
+    "position": 2048,
+    "values": {
+        "f_zorjh38keeug": "Lin Moreau",
+        "f_se2yt73xw3a8": "01a26636-47ee-7634-b2d6-c803ad51cc0a",
+        "f_zw962f5rt2wt": "Writes about the web, and about keeping a site simple to run."
+    },
+    "assets": [
+        {
+            "id": "01a26636-47ee-7634-b2d6-c803ad51cc0a",
+            "file": "assets/01a26636-47ee-7634-b2d6-c803ad51cc0a/author-lin.jpg",
+            "name": "author-lin.jpg",
+            "alt": {},
+            "title": {},
+            "focalPoint": null,
+            "folder": []
+        }
+    ]
+}

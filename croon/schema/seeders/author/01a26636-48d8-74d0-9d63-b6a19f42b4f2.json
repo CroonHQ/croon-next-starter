@@ -1,0 +1,23 @@
+{
+    "id": "01a26636-48d8-74d0-9d63-b6a19f42b4f2",
+    "modelId": "m_2407rthpulqj",
+    "status": "published",
+    "locales": null,
+    "position": 1024,
+    "values": {
+        "f_zorjh38keeug": "Ada Ferrer",
+        "f_se2yt73xw3a8": "01a26636-4739-742c-afb4-d3b367df704c",
+        "f_zw962f5rt2wt": "Builds websites for small studios and keeps their content in Croon."
+    },
+    "assets": [
+        {
+            "id": "01a26636-4739-742c-afb4-d3b367df704c",
+            "file": "assets/01a26636-4739-742c-afb4-d3b367df704c/author-ada.jpg",
+            "name": "author-ada.jpg",
+            "alt": {},
+            "title": {},
+            "focalPoint": null,
+            "folder": []
+        }
+    ]
+}

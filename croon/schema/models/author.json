@@ -1,0 +1,68 @@
+{
+    "id": "m_2407rthpulqj",
+    "apiKey": "author",
+    "kind": "collection",
+    "label": "Author",
+    "description": "The people who write the articles.",
+    "publicRead": false,
+    "titleField": "f_zorjh38keeug",
+    "fields": [
+        {
+            "id": "f_zorjh38keeug",
+            "apiKey": "name",
+            "type": "text",
+            "label": "Name",
+            "required": true,
+            "localized": false,
+            "default": null,
+            "settings": {},
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "input",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_se2yt73xw3a8",
+            "apiKey": "photo",
+            "type": "media",
+            "label": "Photo",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "kinds": [
+                    "image"
+                ]
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "library",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_zw962f5rt2wt",
+            "apiKey": "bio",
+            "type": "longText",
+            "label": "Bio",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "format": "plain"
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "textarea",
+                "width": 100
+            }
+        }
+    ]
+}

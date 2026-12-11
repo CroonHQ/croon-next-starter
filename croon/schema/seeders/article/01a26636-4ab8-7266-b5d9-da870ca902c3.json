@@ -1,0 +1,30 @@
+{
+    "id": "01a26636-4ab8-7266-b5d9-da870ca902c3",
+    "modelId": "m_1pu963l76gyx",
+    "status": "published",
+    "locales": null,
+    "position": 2048,
+    "values": {
+        "f_snvg2iz9gpou": "How this site reads Croon",
+        "f_2uum53yxc92i": "how-this-site-reads-croon",
+        "f_ewqsego7scta": "2026-12-03",
+        "f_xgdvzj9kx2da": "One address, one token kept on the server, and a few queries: the whole connection between the site and Croon.",
+        "f_2ld93farnfx0": "01a26636-45cf-7794-a20a-404a309d7df9",
+        "f_gnefdwdl0vvk": "01a26636-4974-73ab-98f0-c0822671eabd",
+        "f_81hfcrte3byy": "<p>The site reads Croon through its Content API, a read-only REST API at /api/content on your installation. It never writes to Croon.</p><h2>A token that stays on the server</h2><p>The models are private, so every request carries a content token. The site reads it from its environment and only ever uses it on the server or at build time: it never reaches the browser.</p><h2>The queries</h2><ul><li>The home page reads the home singleton and the three newest articles.</li><li>The blog lists every article, newest first, with its author.</li><li>An article page finds its record by its slug.</li></ul><p>Each query asks only for the fields the page shows, and expands the author in the same request, so a page needs one call.</p>",
+        "f_ho57mo2za28h": {
+            "description": "How this starter reads Croon's Content API: one address, a token kept on the server, and a few queries."
+        }
+    },
+    "assets": [
+        {
+            "id": "01a26636-45cf-7794-a20a-404a309d7df9",
+            "file": "assets/01a26636-45cf-7794-a20a-404a309d7df9/cover-reading.jpg",
+            "name": "cover-reading.jpg",
+            "alt": {},
+            "title": {},
+            "focalPoint": null,
+            "folder": []
+        }
+    ]
+}

@@ -1,0 +1,219 @@
+/* The starter's whole design: the same stylesheet in every Croon starter. */
+
+:root {
+  --text: #18181b;
+  --muted: #71717a;
+  --line: #e4e4e7;
+  --surface: #f4f4f5;
+  --accent: #18181b;
+  --radius: 14px;
+  --width: 1120px;
+  --reading: 680px;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  margin: 0 0 1rem;
+}
+
+.header,
+.main,
+.footer {
+  width: min(100% - 2.5rem, var(--width));
+  margin-inline: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.header a {
+  text-decoration: none;
+}
+
+.header__brand {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.main {
+  padding-block: 3rem 5rem;
+}
+
+.footer {
+  padding-block: 2rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.hero {
+  max-width: 760px;
+  margin-bottom: 3.5rem;
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.section-title {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2.5rem 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  margin-bottom: 2.5rem;
+}
+
+.card__link {
+  display: block;
+  text-decoration: none;
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin-bottom: 1rem;
+}
+
+.card__title {
+  font-size: 1.375rem;
+  margin: 0.25rem 0 0.5rem;
+}
+
+@media (hover: hover) {
+  .card__link:hover .card__title {
+    text-decoration: underline;
+  }
+}
+
+.card__excerpt {
+  color: var(--muted);
+  margin: 0;
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.article {
+  max-width: var(--reading);
+  margin-inline: auto;
+}
+
+.article header {
+  margin-bottom: 2rem;
+}
+
+.article__cover {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-bottom: 2.5rem;
+}
+
+.prose h2 {
+  font-size: 1.625rem;
+  margin: 2.5rem 0 0.75rem;
+}
+
+.prose blockquote {
+  margin: 2rem 0;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  border-left: 3px solid var(--text);
+  color: var(--muted);
+}
+
+.prose code {
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.author {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.author__photo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author__name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.author__bio {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.9375rem;
+}

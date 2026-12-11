@@ -1,0 +1,46 @@
+{
+    "id": "m_jh41hmzjcd66",
+    "apiKey": "home",
+    "kind": "singleton",
+    "label": "Home",
+    "description": "The home page: its heading and introduction.",
+    "publicRead": false,
+    "fields": [
+        {
+            "id": "f_piq6hsrse7u1",
+            "apiKey": "title",
+            "type": "text",
+            "label": "Title",
+            "required": true,
+            "localized": false,
+            "default": null,
+            "settings": {},
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "input",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_0d53sd205ko2",
+            "apiKey": "intro",
+            "type": "longText",
+            "label": "Introduction",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "format": "plain"
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "textarea",
+                "width": 100
+            }
+        }
+    ]
+}

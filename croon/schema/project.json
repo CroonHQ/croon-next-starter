@@ -1,0 +1,28 @@
+{
+    "locales": [
+        {
+            "code": "en",
+            "name": "English",
+            "status": "public"
+        }
+    ],
+    "navigation": {
+        "items": [
+            {
+                "kind": "media"
+            },
+            {
+                "kind": "model",
+                "model": "m_jh41hmzjcd66"
+            },
+            {
+                "kind": "model",
+                "model": "m_2407rthpulqj"
+            },
+            {
+                "kind": "model",
+                "model": "m_1pu963l76gyx"
+            }
+        ]
+    }
+}

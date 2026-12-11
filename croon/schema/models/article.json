@@ -1,0 +1,177 @@
+{
+    "id": "m_1pu963l76gyx",
+    "apiKey": "article",
+    "kind": "collection",
+    "label": "Article",
+    "description": "The articles of the blog, newest first.",
+    "publicRead": false,
+    "previewImageField": "f_2ld93farnfx0",
+    "fields": [
+        {
+            "id": "f_snvg2iz9gpou",
+            "apiKey": "title",
+            "type": "text",
+            "label": "Title",
+            "required": true,
+            "localized": false,
+            "default": null,
+            "settings": {},
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "input",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_2uum53yxc92i",
+            "apiKey": "slug",
+            "type": "slug",
+            "label": "Slug",
+            "required": true,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "source": "f_snvg2iz9gpou"
+            },
+            "validations": {
+                "unique": true
+            },
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "input",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_ewqsego7scta",
+            "apiKey": "date",
+            "type": "dateTime",
+            "label": "Date",
+            "required": true,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "includeTime": false
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "input",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_xgdvzj9kx2da",
+            "apiKey": "excerpt",
+            "type": "longText",
+            "label": "Excerpt",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "format": "plain"
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "textarea",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_2ld93farnfx0",
+            "apiKey": "cover",
+            "type": "media",
+            "label": "Cover",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "kinds": [
+                    "image"
+                ]
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "library",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_gnefdwdl0vvk",
+            "apiKey": "author",
+            "type": "relation",
+            "label": "Author",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "models": [
+                    "m_2407rthpulqj"
+                ]
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "picker",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_81hfcrte3byy",
+            "apiKey": "body",
+            "type": "longText",
+            "label": "Body",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "format": "html",
+                "toolbar": [
+                    "bold",
+                    "italic",
+                    "link",
+                    "heading2",
+                    "heading3",
+                    "bulletList",
+                    "numberedList"
+                ]
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "wysiwyg",
+                "width": 100
+            }
+        },
+        {
+            "id": "f_ho57mo2za28h",
+            "apiKey": "seo",
+            "type": "seo",
+            "label": "SEO",
+            "required": false,
+            "localized": false,
+            "default": null,
+            "settings": {
+                "titleLimit": 70,
+                "descriptionLimit": 160
+            },
+            "validations": {},
+            "presentation": {
+                "help": "",
+                "placeholder": "",
+                "editor": "seo",
+                "width": 100
+            }
+        }
+    ]
+}

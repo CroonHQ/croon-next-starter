@@ -1,0 +1,30 @@
+{
+    "id": "01a26636-4a18-73e9-98f3-a1e7bca82661",
+    "modelId": "m_1pu963l76gyx",
+    "status": "published",
+    "locales": null,
+    "position": 1024,
+    "values": {
+        "f_snvg2iz9gpou": "Welcome to your Croon starter",
+        "f_2uum53yxc92i": "welcome",
+        "f_ewqsego7scta": "2026-12-01",
+        "f_xgdvzj9kx2da": "What this starter is, where its content lives, and the first thing to change.",
+        "f_2ld93farnfx0": "01a26636-451b-753c-8718-13ecd68caed3",
+        "f_gnefdwdl0vvk": "01a26636-48d8-74d0-9d63-b6a19f42b4f2",
+        "f_81hfcrte3byy": "<p>This site is a starter: a small blog whose content lives in Croon, a headless CMS you install on your own PHP hosting. The site holds the design and the code; Croon holds the words and the pictures.</p><h2>Where the content lives</h2><p>Open your Croon panel and you will find three models: <strong>Home</strong>, the page you landed on; <strong>Article</strong>, the posts you are reading; and <strong>Author</strong>, the people who write them. Each article links to its author, so a name or a photo changed once changes everywhere.</p><h2>The first thing to change</h2><p>Edit this article&#039;s title in the panel and publish it. Once the site is set up to refresh on publish, as its README explains, the new title shows on its next visit. Everything else works the same way.</p><p>The models and these sample articles came from the starter&#039;s schema/ folder. Keep that folder in your repository: it is how the structure moves between your computer and production.</p>",
+        "f_ho57mo2za28h": {
+            "description": "What this Croon starter is, where its content lives, and the first thing to change."
+        }
+    },
+    "assets": [
+        {
+            "id": "01a26636-451b-753c-8718-13ecd68caed3",
+            "file": "assets/01a26636-451b-753c-8718-13ecd68caed3/cover-welcome.jpg",
+            "name": "cover-welcome.jpg",
+            "alt": {},
+            "title": {},
+            "focalPoint": null,
+            "folder": []
+        }
+    ]
+}
